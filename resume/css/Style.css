@@ -43,8 +43,8 @@
 }
 
 #resume .my-description {
-  max-width: 525px;
   width: 100%;
+  margin: 0;
   font-family: "Montserrat", sans-serif;
   font-style: normal;
   font-weight: 400;
@@ -144,6 +144,33 @@
   color: #000000;
 }
 
+#resume .work-summary {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: #000000;
+  margin: 0 0 6px 0;
+}
+
+#resume .resume-block {
+  margin-bottom: 44px;
+}
+
+#resume .resume-link {
+  color: #005fff;
+  text-decoration: underline;
+}
+
+#resume .education-description {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: #000000;
+  margin: 0 0 20px 0;
+}
+
 #resume .work-duties-list {
   padding: 0 0 0 14px;
   margin: 0;
@@ -191,8 +218,18 @@
 
 #resume .contacts-container,
 #resume .tech-skills-container,
-#resume .soft-skills-container {
+#resume .soft-skills-container,
+#resume .sidebar-block {
   margin: 48px 40px;
+}
+
+#resume .sidebar-text {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: #161d2a;
+  margin: 0;
 }
 
 #resume .sidebar-title {
@@ -219,12 +256,15 @@
 }
 
 #resume .contacts-number,
-#resume .contacts-email {
+#resume .contacts-email,
+#resume .contacts-link,
+#resume .contacts-text {
   font-style: normal;
   font-weight: 400;
   font-size: 15px;
   line-height: 24px;
   color: #161d2a;
+  overflow-wrap: anywhere;
 }
 
 #resume .skills-list {
