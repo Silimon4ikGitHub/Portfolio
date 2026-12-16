@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Swiss Domestica — Carrello (prototipo D)</title>
+    <title>Swiss Domestica — Carrello</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,32 +17,28 @@
     <header class="site-header">
       <div class="site-header__inner">
         <a class="logo-link" href="index.html" aria-label="Swiss Domestica">
-          <img
-            class="logo"
-            src="assets/logo-swiss-domestica.png"
-            alt="Swiss Domestica — Elettrodomestici | Pianificazione luce"
-            width="180"
-            height="72"
-          />
+          <img class="logo" src="assets/logo-swiss-domestica.png" alt="Swiss Domestica" width="180" height="72" />
         </a>
-        <div class="header-actions">
-          <div class="lang-switch" role="group" aria-label="Language">
-            <button type="button" data-lang="it">IT</button>
-            <button type="button" data-lang="de">DE</button>
+        <div class="header-right">
+          <nav class="site-nav--inline" aria-label="Main">
+            <a href="index.html" data-i18n="navHome"></a>
+            <a href="catalogo.html" data-i18n="navCatalog"></a>
+            <a href="carrello.html" aria-current="page" data-i18n="navCart"></a>
+          </nav>
+          <div class="header-actions">
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" data-lang="it">IT</button>
+              <button type="button" data-lang="de">DE</button>
+            </div>
+            <a class="nav-cart" href="carrello.html">
+              <span data-i18n="navCart"></span>
+              <span class="nav-cart__badge" data-cart-count>0</span>
+            </a>
+            <button class="menu-toggle" type="button" data-menu-toggle data-i18n="menu"></button>
           </div>
-          <a class="nav-cart" href="carrello.html">
-            <span data-i18n="navCart"></span>
-            <span class="nav-cart__badge" data-cart-count>0</span>
-          </a>
-          <button class="menu-toggle" type="button" data-menu-toggle data-i18n="menu"></button>
         </div>
       </div>
-      <nav class="site-nav site-nav--desktop" aria-label="Main">
-        <a href="index.html" data-i18n="navHome"></a>
-        <a href="catalogo.html" data-i18n="navCatalog"></a>
-        <a href="carrello.html" aria-current="page" data-i18n="navCart"></a>
-      </nav>
-      <nav class="site-nav site-nav--drawer" data-nav-drawer aria-label="Main">
+      <nav class="site-nav--drawer" data-nav-drawer aria-label="Main">
         <a href="index.html" data-i18n="navHome"></a>
         <a href="catalogo.html" data-i18n="navCatalog"></a>
         <a href="carrello.html" aria-current="page" data-i18n="navCart"></a>
@@ -51,28 +47,31 @@
 
     <main>
       <div data-cart-view>
-        <h1 data-i18n="cartTitle"></h1>
+        <h1 class="page-title" data-i18n="cartTitle"></h1>
         <div data-cart-empty hidden>
           <p data-i18n="cartEmpty"></p>
           <p>
-            <a class="btn btn--secondary" href="catalogo.html" data-i18n="cartContinue"></a>
+            <a class="btn btn--ghost" href="catalogo.html" data-i18n="cartContinue"></a>
           </p>
         </div>
 
         <div class="cart-layout">
-          <div>
-            <div class="cart-lines" data-cart-lines></div>
-          </div>
+          <div class="cart-lines" data-cart-lines></div>
           <div>
             <aside class="cart-summary" data-cart-summary hidden>
-              <h2 data-i18n="subtotal"></h2>
               <div class="total-row">
+                <span data-i18n="subtotal"></span>
                 <span class="price" data-cart-total>CHF 0</span>
+              </div>
+              <div class="price-row" style="margin-bottom:1rem">
                 <span class="tag-demo" data-i18n="demoPrice"></span>
+              </div>
+              <div class="form-actions">
+                <a class="btn btn--ghost" href="catalogo.html" data-i18n="cartContinue"></a>
               </div>
             </aside>
 
-            <section class="form-panel" data-form-panel hidden style="margin-top: 1rem">
+            <section class="form-panel" data-form-panel hidden>
               <h2 data-i18n="formTitle"></h2>
               <form class="form-grid" data-quote-form novalidate>
                 <label class="field"

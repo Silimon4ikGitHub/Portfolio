@@ -32,15 +32,13 @@ window.SD_HOME = {
 
   hero: {
     it: {
-      title: "Elettrodomestici per la tua casa in montagna",
-      lead:
-        "Valposchiavo e Engadina — catalogo e preventivo su richiesta. Prezzi dimostrativi.",
+      title: "Elettrodomestici\nper la tua casa\nin montagna.",
+      lead: "Valposchiavo e Engadina — catalogo e preventivo su richiesta.",
       cta: "Apri il catalogo"
     },
     de: {
-      title: "Hausgeräte für Ihr Zuhause in den Bergen",
-      lead:
-        "Valposchiavo und Engadin — Katalog und Offerte auf Anfrage. Demonstrationspreise.",
+      title: "Hausgeräte\nfür Ihr Zuhause\nin den Bergen.",
+      lead: "Valposchiavo und Engadin — Katalog und Offerte auf Anfrage.",
       cta: "Katalog öffnen"
     }
   },

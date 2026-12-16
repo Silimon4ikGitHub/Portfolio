@@ -5,8 +5,7 @@
 window.SD_I18N = {
   it: {
     langName: "Italiano",
-    demoBanner:
-      "Mockup dimostrativo: prezzi e offerte sono fittizi. Nessun ordine reale viene inviato.",
+    demoBanner: "Mockup dimostrativo — prezzi fittizi. Nessun ordine reale.",
     brandSubtitle: "Elettrodomestici · Valposchiavo & Engadina",
     navHome: "Home",
     navCatalog: "Catalogo",
@@ -103,8 +102,7 @@ window.SD_I18N = {
   },
   de: {
     langName: "Deutsch",
-    demoBanner:
-      "Demonstrations-Mockup: Preise und Angebote sind fiktiv. Es wird keine echte Bestellung gesendet.",
+    demoBanner: "Demo-Mockup — fiktive Preise. Keine echte Bestellung.",
     brandSubtitle: "Hausgeräte · Valposchiavo & Engadin",
     navHome: "Home",
     navCatalog: "Katalog",

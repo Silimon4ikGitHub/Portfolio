@@ -47,7 +47,7 @@
           return `<article class="news-item" id="news-${SDIllustrations.escapeHtml(item.id)}">
             <h3>${SDIllustrations.escapeHtml(n.title)}</h3>
             <p data-news-summary="${item.id}">${SDIllustrations.escapeHtml(n.summary)}</p>
-            <button type="button" class="btn btn--ghost" data-news-open="${item.id}">${SDIllustrations.escapeHtml(SDApp.t("newsRead"))}</button>
+            <button type="button" class="btn btn--ghost" data-news-open="${item.id}" style="border:0;text-decoration:underline;padding:.2rem 0">${SDIllustrations.escapeHtml(SDApp.t("newsRead"))}</button>
             <div hidden data-news-body="${item.id}"><p>${SDIllustrations.escapeHtml(n.body)}</p></div>
           </article>`;
         })

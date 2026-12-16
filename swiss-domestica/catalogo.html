@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Swiss Domestica — Catalogo (prototipo D)</title>
+    <title>Swiss Domestica — Catalogo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,32 +17,28 @@
     <header class="site-header">
       <div class="site-header__inner">
         <a class="logo-link" href="index.html" aria-label="Swiss Domestica">
-          <img
-            class="logo"
-            src="assets/logo-swiss-domestica.png"
-            alt="Swiss Domestica — Elettrodomestici | Pianificazione luce"
-            width="180"
-            height="72"
-          />
+          <img class="logo" src="assets/logo-swiss-domestica.png" alt="Swiss Domestica" width="180" height="72" />
         </a>
-        <div class="header-actions">
-          <div class="lang-switch" role="group" aria-label="Language">
-            <button type="button" data-lang="it">IT</button>
-            <button type="button" data-lang="de">DE</button>
+        <div class="header-right">
+          <nav class="site-nav--inline" aria-label="Main">
+            <a href="index.html" data-i18n="navHome"></a>
+            <a href="catalogo.html" aria-current="page" data-i18n="navCatalog"></a>
+            <a href="carrello.html" data-i18n="navCart"></a>
+          </nav>
+          <div class="header-actions">
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" data-lang="it">IT</button>
+              <button type="button" data-lang="de">DE</button>
+            </div>
+            <a class="nav-cart" href="carrello.html">
+              <span data-i18n="navCart"></span>
+              <span class="nav-cart__badge" data-cart-count>0</span>
+            </a>
+            <button class="menu-toggle" type="button" data-menu-toggle data-i18n="menu"></button>
           </div>
-          <a class="nav-cart" href="carrello.html">
-            <span data-i18n="navCart"></span>
-            <span class="nav-cart__badge" data-cart-count>0</span>
-          </a>
-          <button class="menu-toggle" type="button" data-menu-toggle data-i18n="menu"></button>
         </div>
       </div>
-      <nav class="site-nav site-nav--desktop" aria-label="Main">
-        <a href="index.html" data-i18n="navHome"></a>
-        <a href="catalogo.html" aria-current="page" data-i18n="navCatalog"></a>
-        <a href="carrello.html" data-i18n="navCart"></a>
-      </nav>
-      <nav class="site-nav site-nav--drawer" data-nav-drawer aria-label="Main">
+      <nav class="site-nav--drawer" data-nav-drawer aria-label="Main">
         <a href="index.html" data-i18n="navHome"></a>
         <a href="catalogo.html" aria-current="page" data-i18n="navCatalog"></a>
         <a href="carrello.html" data-i18n="navCart"></a>
@@ -50,7 +46,7 @@
     </header>
 
     <main>
-      <h1 data-i18n="navCatalog"></h1>
+      <h1 class="page-title" data-i18n="navCatalog"></h1>
       <div class="category-chips" data-category-chips></div>
       <button type="button" class="btn btn--ghost filters-toggle" data-filters-toggle data-i18n="filters"></button>
 
@@ -76,7 +72,7 @@
             <span data-attr-label></span>
             <select name="attr"></select>
           </label>
-          <button class="btn btn--secondary" type="submit" data-i18n="searchBtn"></button>
+          <button class="btn btn--primary" type="submit" data-i18n="searchBtn"></button>
           <button class="btn btn--ghost" type="button" data-filter-reset data-i18n="filterReset"></button>
         </form>
 
@@ -91,11 +87,6 @@
       <div class="site-footer__inner">
         <strong>Swiss Domestica</strong>
         <span data-i18n="regionsNote"></span>
-        <span
-          ><span data-i18n="addressPlaceholder"></span> ·
-          <span data-i18n="phonePlaceholder"></span> ·
-          <span data-i18n="email"></span
-        ></span>
       </div>
     </footer>
 

@@ -44,16 +44,20 @@
     wrap.innerHTML = items
       .map(({ product: p, qty }) => {
         const name = p.name[lang] || p.name.it;
+        const thumb = SDIllustrations.photoFor(p.illustration)
+          ? `<img src="${SDIllustrations.photoFor(p.illustration)}" alt="" />`
+          : SDIllustrations.svgFor(p.illustration);
         return `<div class="cart-line" data-id="${SDIllustrations.escapeHtml(p.id)}">
-          <div class="cart-line__thumb">${SDIllustrations.svgFor(p.illustration)}</div>
+          <div class="cart-line__thumb">${thumb}</div>
           <div>
             <strong>${SDIllustrations.escapeHtml(name)}</strong>
+            <div class="note-quiet">${SDIllustrations.escapeHtml(p.model)}</div>
             <div class="qty-control">
               <button type="button" data-dec aria-label="-">−</button>
               <input type="number" min="1" value="${qty}" data-qty />
               <button type="button" data-inc aria-label="+">+</button>
-              <button type="button" class="btn btn--ghost" data-remove style="margin-left:.5rem;padding:.25rem .5rem;font-size:.8rem">${SDIllustrations.escapeHtml(SDApp.t("remove"))}</button>
             </div>
+            <button type="button" class="btn btn--ghost" data-remove style="margin-top:.45rem;padding:.2rem .45rem;font-size:.8rem;text-decoration:underline;border:0">${SDIllustrations.escapeHtml(SDApp.t("remove"))}</button>
           </div>
           <div class="cart-line__price price">${SDIllustrations.formatChf(p.priceChf * qty)}</div>
         </div>`;
