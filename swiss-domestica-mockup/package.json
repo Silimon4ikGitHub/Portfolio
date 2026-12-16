@@ -1,0 +1,14 @@
+{
+  "name": "swiss-domestica-mockup",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static HTML mockup for Swiss Domestica",
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=desktop",
+    "test:mobile": "playwright test --project=mobile"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0"
+  }
+}
