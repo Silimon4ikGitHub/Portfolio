@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swiss Domestica — Catalogo (mockup)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="catalog">
+    <div class="demo-banner" data-i18n="demoBanner"></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/logo-swiss-domestica.png"
+            width="822"
+            height="327"
+            alt="Swiss Domestica"
+          />
+          <span class="brand__text">
+            <span class="brand__name">SWISS DOMESTICA</span>
+            <span class="brand__sub" data-i18n="brandSubtitle"></span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-set-lang="it" aria-pressed="true">IT</button>
+            <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="cart-link" href="carrello.html" data-testid="cart-link">
+            <span data-i18n="navCart"></span>
+            <span class="cart-link__count" data-cart-count hidden>0</span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="site-nav"
+            data-i18n="menu"
+          ></button>
+        </div>
+      </div>
+      <nav class="site-nav" id="site-nav" data-nav-panel>
+        <a href="index.html" data-i18n="navHome"></a>
+        <a href="catalogo.html" aria-current="page" data-i18n="navCatalog"></a>
+        <a href="carrello.html" data-i18n="navCart"></a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="section__head">
+        <h1 data-i18n="navCatalog"></h1>
+      </div>
+
+      <div class="chip-row" data-cat-tabs></div>
+
+      <div class="catalog-layout">
+        <aside class="filters" data-testid="filters">
+          <h2 data-i18n="filters"></h2>
+          <form data-filter-form>
+            <label for="q" data-i18n="searchBtn"></label>
+            <input
+              id="q"
+              type="search"
+              data-filter-q
+              data-i18n-placeholder="searchPlaceholder"
+              data-testid="search-input"
+            />
+
+            <label for="brand" data-i18n="filterBrand"></label>
+            <select id="brand" data-filter-brand data-testid="filter-brand"></select>
+
+            <label data-i18n="filterPrice"></label>
+            <div class="filters__row">
+              <input
+                type="number"
+                min="0"
+                step="1"
+                data-filter-min
+                data-i18n-placeholder="filterPriceMin"
+                data-testid="filter-min"
+              />
+              <input
+                type="number"
+                min="0"
+                step="1"
+                data-filter-max
+                data-i18n-placeholder="filterPriceMax"
+                data-testid="filter-max"
+              />
+            </div>
+
+            <label for="attr" data-filter-attr-label></label>
+            <select id="attr" data-filter-attr data-testid="filter-attr"></select>
+
+            <div class="filters__actions">
+              <button class="btn btn--primary" type="submit" data-i18n="searchBtn"></button>
+              <button
+                class="btn btn--ghost"
+                type="button"
+                data-filter-reset
+                data-i18n="filterReset"
+                data-testid="filter-reset"
+              ></button>
+            </div>
+          </form>
+        </aside>
+
+        <section>
+          <div class="results-meta">
+            <span data-results-count data-testid="results-count"></span>
+          </div>
+          <div class="empty-state" data-empty hidden data-testid="empty-state">
+            <p data-i18n="emptyState"></p>
+          </div>
+          <div class="product-grid" data-results data-testid="results"></div>
+        </section>
+      </div>
+    </main>
+
+    <a class="cart-link sticky-cart-mobile" href="carrello.html">
+      <span data-i18n="stickyCart"></span>
+      <span class="cart-link__count" data-cart-count hidden>0</span>
+    </a>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <strong>Swiss Domestica</strong>
+        <p data-i18n="regionsNote"></p>
+        <p>
+          <span data-i18n="contact"></span>:
+          <span class="placeholder" data-i18n="addressPlaceholder"></span> ·
+          <span class="placeholder" data-i18n="phonePlaceholder"></span> ·
+          <a href="mailto:info@swissdomestica.ch">info@swissdomestica.ch</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="data/i18n.js"></script>
+    <script src="data/products.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/catalog.js"></script>
+  </body>
+</html>

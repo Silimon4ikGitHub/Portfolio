@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swiss Domestica — Carrello (mockup)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="cart">
+    <div class="demo-banner" data-i18n="demoBanner"></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/logo-swiss-domestica.png"
+            width="822"
+            height="327"
+            alt="Swiss Domestica"
+          />
+          <span class="brand__text">
+            <span class="brand__name">SWISS DOMESTICA</span>
+            <span class="brand__sub" data-i18n="brandSubtitle"></span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-set-lang="it" aria-pressed="true">IT</button>
+            <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="cart-link" href="carrello.html" data-testid="cart-link">
+            <span data-i18n="navCart"></span>
+            <span class="cart-link__count" data-cart-count hidden>0</span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="site-nav"
+            data-i18n="menu"
+          ></button>
+        </div>
+      </div>
+      <nav class="site-nav" id="site-nav" data-nav-panel>
+        <a href="index.html" data-i18n="navHome"></a>
+        <a href="catalogo.html" data-i18n="navCatalog"></a>
+        <a href="carrello.html" aria-current="page" data-i18n="navCart"></a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="section__head">
+        <h1 data-i18n="cartTitle"></h1>
+      </div>
+
+      <div class="empty-state" data-cart-empty data-testid="cart-empty">
+        <p data-i18n="cartEmpty"></p>
+        <p><a class="btn btn--primary" href="catalogo.html" data-i18n="cartContinue"></a></p>
+      </div>
+
+      <div data-cart-list data-testid="cart-list"></div>
+
+      <div class="cart-summary" data-cart-summary hidden data-testid="cart-summary">
+        <span data-i18n="subtotal"></span>
+        <strong data-cart-total data-testid="cart-total">CHF 0</strong>
+      </div>
+
+      <div data-quote-form-wrap hidden data-testid="quote-form-wrap">
+        <form class="quote-form" data-quote-form novalidate>
+          <h2 data-i18n="formTitle"></h2>
+          <p class="hint" data-i18n="regionsNote"></p>
+
+          <label for="name" data-i18n="formName"></label>
+          <input id="name" name="name" required data-testid="form-name" />
+
+          <label for="email" data-i18n="formEmail"></label>
+          <input id="email" name="email" type="email" required data-testid="form-email" />
+
+          <label for="phone" data-i18n="formPhone"></label>
+          <input id="phone" name="phone" type="tel" required data-testid="form-phone" />
+
+          <label for="locality" data-i18n="formLocality"></label>
+          <input id="locality" name="locality" required data-testid="form-locality" />
+          <p class="hint" data-i18n="formLocalityHint"></p>
+
+          <label for="preferred" data-i18n="formPreferred"></label>
+          <select id="preferred" name="preferred" required data-testid="form-preferred">
+            <option value=""></option>
+            <option value="phone" data-i18n="formPreferredPhone"></option>
+            <option value="email" data-i18n="formPreferredEmail"></option>
+          </select>
+
+          <label for="message" data-i18n="formMessage"></label>
+          <textarea id="message" name="message" rows="4" data-testid="form-message"></textarea>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required data-testid="form-consent" />
+            <span data-i18n="formConsent"></span>
+          </label>
+
+          <p class="form-error" data-form-error hidden data-testid="form-error"></p>
+
+          <button
+            class="btn btn--accent"
+            type="submit"
+            data-i18n="requestQuote"
+            data-testid="request-quote"
+          ></button>
+        </form>
+      </div>
+
+      <div class="confirm-box" data-confirm hidden data-testid="demo-confirm">
+        <h2 data-i18n="confirmTitle"></h2>
+        <p data-i18n="confirmBody"></p>
+        <p>
+          <span data-i18n="confirmRef"></span>:
+          <strong data-confirm-ref data-testid="confirm-ref"></strong>
+        </p>
+        <p>
+          <a class="btn btn--accent" href="catalogo.html" data-i18n="confirmBack"></a>
+        </p>
+      </div>
+    </main>
+
+    <a class="cart-link sticky-cart-mobile" href="carrello.html">
+      <span data-i18n="stickyCart"></span>
+      <span class="cart-link__count" data-cart-count hidden>0</span>
+    </a>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <strong>Swiss Domestica</strong>
+        <p data-i18n="regionsNote"></p>
+        <p>
+          <span data-i18n="contact"></span>:
+          <span class="placeholder" data-i18n="addressPlaceholder"></span> ·
+          <span class="placeholder" data-i18n="phonePlaceholder"></span> ·
+          <a href="mailto:info@swissdomestica.ch">info@swissdomestica.ch</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="data/i18n.js"></script>
+    <script src="data/products.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

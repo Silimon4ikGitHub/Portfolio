@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swiss Domestica — Home (mockup)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="demo-banner" data-i18n="demoBanner"></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="index.html">
+          <img
+            src="assets/logo-swiss-domestica.png"
+            width="822"
+            height="327"
+            alt="Swiss Domestica"
+          />
+          <span class="brand__text">
+            <span class="brand__name">SWISS DOMESTICA</span>
+            <span class="brand__sub" data-i18n="brandSubtitle"></span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-set-lang="it" aria-pressed="true">IT</button>
+            <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="cart-link" href="carrello.html" data-testid="cart-link">
+            <span data-i18n="navCart"></span>
+            <span class="cart-link__count" data-cart-count hidden>0</span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-expanded="false"
+            aria-controls="site-nav"
+            data-i18n="menu"
+          ></button>
+        </div>
+      </div>
+      <nav class="site-nav" id="site-nav" data-nav-panel>
+        <a href="index.html" aria-current="page" data-i18n="navHome"></a>
+        <a href="catalogo.html" data-i18n="navCatalog"></a>
+        <a href="carrello.html" data-i18n="navCart"></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero__brand">SWISS <span>DOMESTICA</span></p>
+        <h1 data-hero-title></h1>
+        <p data-hero-lead></p>
+        <div class="hero__cta">
+          <a class="btn btn--accent" href="catalogo.html" data-hero-cta></a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2 data-i18n="topProducts"></h2>
+          <a href="catalogo.html" data-i18n="seeAll"></a>
+        </div>
+        <div class="product-grid" data-featured></div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2 data-i18n="offersTitle"></h2>
+        </div>
+        <div class="offer-strip" data-offers></div>
+      </section>
+
+      <section class="section">
+        <div class="section__head">
+          <h2 data-i18n="newsTitle"></h2>
+        </div>
+        <div class="news-list" data-news-list></div>
+      </section>
+    </main>
+
+    <a class="cart-link sticky-cart-mobile" href="carrello.html">
+      <span data-i18n="stickyCart"></span>
+      <span class="cart-link__count" data-cart-count hidden>0</span>
+    </a>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <strong>Swiss Domestica</strong>
+        <p data-i18n="regionsNote"></p>
+        <p>
+          <span data-i18n="contact"></span>:
+          <span class="placeholder" data-i18n="addressPlaceholder"></span> ·
+          <span class="placeholder" data-i18n="phonePlaceholder"></span> ·
+          <a href="mailto:info@swissdomestica.ch">info@swissdomestica.ch</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="data/i18n.js"></script>
+    <script src="data/products.js"></script>
+    <script src="data/home-content.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>
